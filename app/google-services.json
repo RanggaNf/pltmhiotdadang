@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "777584919381",
+    "firebase_url": "https://pltmh-dadang-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pltmh-dadang",
+    "storage_bucket": "pltmh-dadang.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777584919381:android:eb0f994866ed423fc6e5dc",
+        "android_client_info": {
+          "package_name": "com.aplikasidadang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXuW68VVogDkCnZYuGhHkcUWiFADNLl6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
